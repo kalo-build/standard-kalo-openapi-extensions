@@ -1,0 +1,16 @@
+name: standard-kalo-openapi-extensions
+version: "1.0.0"
+description: Vendor extension features for enriching OpenAPI schemas in the Kalo ecosystem.
+
+features:
+  x-ref-model:
+    description: |
+      Marks a foreign key property with the name of the target entity.
+      Enables type-agnostic FK resolution without relying on naming
+      conventions or field format.
+    scope: property
+    example: |
+      assignee_id:
+        type: string
+        format: uuid
+        x-ref-model: Membership
